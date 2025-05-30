@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "808166845275",
+    "project_id": "monitoralerta-a3f4a",
+    "storage_bucket": "monitoralerta-a3f4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:808166845275:android:21eb10f248c0db90d0087e",
+        "android_client_info": {
+          "package_name": "com.example.monitor_alertas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3gGiheXS7ucPf-NuecH-GY46qNKD_JbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
