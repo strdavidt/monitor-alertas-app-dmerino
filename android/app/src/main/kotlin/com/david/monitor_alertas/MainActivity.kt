@@ -1,4 +1,4 @@
-package com.example.monitor_alertas
+package com.david.monitor_alertas
 
 import io.flutter.embedding.android.FlutterActivity
 
